@@ -9,7 +9,7 @@
 
 **Completed:** December 2026
 
-![U.S. Wildfire Dashboard showing fire locations, containment levels, and reported impacts](images/Wildfire_Dashboard.webp)
+![U.S. Wildfire Dashboard showing fire locations, containment levels, and reported impacts](images/Wildfire_Dashboard.png)
 
 ## The question
 
