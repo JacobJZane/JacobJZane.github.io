@@ -9,7 +9,7 @@
 
 **Completed:** December 2026
 
-![Interactive wildfire dashboard displaying active fires, containment levels, and reported impacts across the United States](images/Screenshot 2026-12-05 004123.webp)
+![U.S. Wildfire Dashboard showing fire locations, containment levels, and reported impacts](images/Wildfire_Dashboard.webp)
 
 ## The question
 
@@ -17,7 +17,7 @@ How are wildfires distributed across the United States, and how can geographic i
 
 ## Data
 
-I used wildfire incident data displayed through ArcGIS Online to map fire locations and summarize associated information, including incident size, containment status, injuries, and destroyed residences. The dashboard includes geographic fire locations and incident attributes such as discovery age and reported acreage. The specific dataset publisher and update date should be verified from the original ArcGIS layer.
+I used wildfire incident data displayed through ArcGIS Online to map fire locations and summarize associated information, including incident size, containment status, injuries, and destroyed residences. The dashboard includes geographic fire locations and incident attributes such as discovery age and reported acreage. The specific dataset publisher and update date still need to be verified from the original ArcGIS layer.
 
 ## Method
 
@@ -38,3 +38,4 @@ If I were to improve this dashboard, I would incorporate wildfire perimeter boun
 ---
 
 [Back to all projects](index.html)
+
