@@ -1,5 +1,5 @@
 
-[Home](index.html) | [About](about.html) | [Resume](resume.html) | [Kilauea](kilauea.html) | [COVID-19](covid.html) | [Wildfires](wildfire.html) | [Lake District](lakedistrict.html)
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [Kilauea](kilauea.html) | [COVID](covid.html) | [Wildfires](wildfire.html) | [Lake District](lakedistrict.html)
 
 ---
 
