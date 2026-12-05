@@ -9,9 +9,7 @@
 
 **Completed:** November 2026
 
-![Interactive map showing mountain peaks and elevation across England's Lake District National Park](images/lake_district_fells.png)
-
-**Screen recording:** [Watch the Lake District Fells StoryMap](images/lake_district_fells.mp4)
+![Animated Lake District Fells map showing mountain peaks, elevation, and terrain](images/lake_district_fells.gif)
 
 *Interactive version, live as of December 2026: [Explore the Lake District Fells StoryMap](https://arcg.is/0PmXvq2)*
 
