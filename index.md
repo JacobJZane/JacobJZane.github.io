@@ -29,4 +29,5 @@ An interactive ArcGIS StoryMap exploring the geography, elevation, and mountaino
 
 ---
 
-[More about me](about.html) | [Resume](resume.html) | [Email](JacobZane1@Gmail.com)
+
+[More about me](about.html) | [Resume](resume.html) | [Email](mailto:JacobZane1@gmail.com)
